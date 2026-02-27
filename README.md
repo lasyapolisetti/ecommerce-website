@@ -48,7 +48,7 @@ test_db.php
 
 ## 🌐 Live Demo
 
-*Add your InfinityFree link here*
+http://lasya-store.infinityfreeapp.com/
 
 ---
 
