@@ -1,4 +1,4 @@
-<?php
+S<?php
 include 'includes/db.php';
 
 if ($conn) {
